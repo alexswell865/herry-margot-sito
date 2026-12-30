@@ -210,6 +210,15 @@
     .hero-logo::after{animation:none}
     .btn,.social-card{transition:none}
   }
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.product{border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-soft);overflow:hidden;display:flex;flex-direction:column}
+.product .shot{background:#f4f2ec;line-height:0}
+.product .shot img{width:100%;height:auto;display:block}
+.product .pbody{padding:24px 26px 28px;display:flex;flex-direction:column;gap:8px;flex:1}
+.product h3{margin:0}
+.product .price{color:var(--lime);font-weight:700;font-size:1.05rem}
+.product .pbody .btn{margin-top:auto;align-self:flex-start}
+@media (max-width:900px){.products{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -426,10 +435,48 @@
 
   <section id="negozio">
     <div class="wrap">
-      <div class="band reveal">
+      <div class="sec-head reveal">
+        <p class="kicker">Il negozio</p>
+        <h2>Le magliette ufficiali</h2>
+        <p>Abbigliamento ufficiale Herry &amp; Margot: il logo dell'etichetta sul petto e la firma in corsivo alla nuca. Per i bambini da 0 a 6 anni, i disegni di Leo Mumu; per ragazzi e adulti, solo la firma Herry &amp; Margot. Ogni scheda si apre direttamente nel negozio.</p>
+      </div>
+      <div class="products">
+
+        <article class="product reveal">
+          <div class="shot"><img src="https://image.spreadshirtmedia.net/image-server/v1/products/DPT6A2DPV1D32999177467176X7Y587W2345H2513DPV2D32999448398767X0Y-1148W700H145/views/1?width=2000&height=2000&appearanceId=2" alt="Maglietta nera Herry & Margot con l'uccello geometrico"></div>
+          <div class="pbody">
+            <h3>Maglietta Uccello Nera</h3>
+            <p>T-shirt uomo · Uccello geometrico sul petto, firma alla nuca · Taglie S–5XL</p>
+            <p class="price">€ 29,49</p>
+            <a class="btn btn-sm btn-listen" href="https://herrymargot.myspreadshop.it/herry+margot+maglietta+uccello+nera-A32c7ab5f6c39b295?sellable=rsss6vggnt05-6&appearance=2" target="_blank" rel="noopener">Acquista ora</a>
+          </div>
+        </article>
+
+        <article class="product reveal">
+          <div class="shot"><img src="https://image.spreadshirtmedia.net/image-server/v1/products/DPT6A1DPV1D32999465450577X0Y-1148W700H145/views/1?width=2000&height=2000&appearanceId=1" alt="Maglietta bianca Herry & Margot con l'uccello geometrico"></div>
+          <div class="pbody">
+            <h3>Maglietta Uccello Bianca</h3>
+            <p>T-shirt uomo · Uccello geometrico sul petto, firma alla nuca · Taglie S–5XL</p>
+            <p class="price">€ 29,49</p>
+            <a class="btn btn-sm btn-listen" href="https://herrymargot.myspreadshop.it/herry+margot+maglietta+uccello+bianca-A32c7ac6607fb0fe1?sellable=rsssl9lryuw1-6&appearance=1" target="_blank" rel="noopener">Acquista ora</a>
+          </div>
+        </article>
+
+        <article class="product reveal">
+          <div class="shot"><img src="https://image.spreadshirtmedia.net/image-server/v1/products/DPT6A2DPV1D32999431604683X7Y505W2112H2160DPV2D32999448398767X0Y-1148W700H145/views/1?width=2000&height=2000&appearanceId=2" alt="Maglietta nera Herry & Margot con il pinguino con le cuffie"></div>
+          <div class="pbody">
+            <h3>Maglietta Pinguino Nera</h3>
+            <p>T-shirt uomo · Pinguino con le cuffie sul petto, firma alla nuca · Taglie S–5XL</p>
+            <p class="price">€ 29,49</p>
+            <a class="btn btn-sm btn-listen" href="https://herrymargot.myspreadshop.it/herry+margot+maglietta+pinguino+nera-A32c7ad0aaee2d3a0?sellable=rsssuah5m080-6&appearance=2" target="_blank" rel="noopener">Acquista ora</a>
+          </div>
+        </article>
+
+      </div>
+      <div class="band reveal" style="margin-top:26px">
         <div class="txt">
-          <h2>Negozio</h2>
-          <p>Abbigliamento e gadget ufficiali Herry &amp; Margot. Per i bambini da 0 a 6 anni, i disegni di Leo Mumu; per ragazzi e adulti, solo la firma Herry &amp; Margot.</p>
+          <h2>Tutto il negozio</h2>
+          <p>Felpe, tazze e gli altri articoli ufficiali Herry &amp; Margot e Leo Mumu sono nel negozio completo.</p>
         </div>
         <a class="btn btn-listen" href="https://herrymargot.myspreadshop.it" target="_blank" rel="noopener">Apri il negozio</a>
       </div>
